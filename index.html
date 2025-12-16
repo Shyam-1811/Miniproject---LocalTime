@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+        <h1>your local time  </h1>
+       <div id="main">
+        <button id="button"> Time </button>
+       </div>
+       <div ><span id="time"></span></div>
+
+
+    <script>
+        const butt = document.getElementById("button");
+       const result = document.getElementById("time");
+       butt.addEventListener('click', function (e) {
+        setInterval(function(){
+              let date = new Date();
+              result.innerHTML = date.toLocaleTimeString();
+              result.style.color = "white";  
+        },1000)
+       })
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+body{
+
+    background-color: #4e4848;
+    }
+    h1{
+       padding-top: 150px;
+       padding-left: 500px;
+       padding-bottom: 50px;
+       /* padding-right: 200px; */
+        color: antiquewhite;
+      
+    }
+    #button {
+        height: 55px;
+        width: 85px;
+        border-radius: 10px;
+         margin-left: 550px;
+        background-color: cornflowerblue;
+        color: black;
+        /* margin-bottom: 50px; */
+        
+    }
+    /* #time{
+        margin-left: 550px;
+    } */
